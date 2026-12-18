@@ -7,10 +7,10 @@ def transform_data(data:dict):
     data["common_player_info"] = transform_common_player_info(data["common_player_info"])
     return data
 
-def transform_game(game:pd.DataFrame):
+def transform_game(game:pd.DataFrame) -> pd.DataFrame:
     pass
 
-def transform_player(player:pd.DataFrame):
+def transform_player(player:pd.DataFrame) -> pd.DataFrame:
     pass
 
 def transform_team(team: pd.DataFrame) -> pd.DataFrame:
@@ -21,5 +21,5 @@ def transform_team(team: pd.DataFrame) -> pd.DataFrame:
 
     return team
 
-def transform_common_player_info(player_info:pd.DataFrame):
+def transform_common_player_info(player_info:pd.DataFrame) -> pd.DataFrame:
     pass
