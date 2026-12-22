@@ -1,10 +1,13 @@
 from extract import extract_data
 from transform import transform_data
+from checks import run_checks
 
 
 def main():
     raw_data = extract_data()
     transformed_data = transform_data(raw_data.copy())
+    run_checks(transformed_data)
+    print("Data checks passed.")
 
     for name, transformed_df in transformed_data.items():
         raw_df = raw_data[name]
